@@ -5,23 +5,23 @@
 
 ## Stacks/Libraries used :
 
-- React Native Expo - v42.0.1
-- Expo Camera - v11.2.2
-- Expo Image Picker - v10.2.2
-- React Navigation - v6.0.2
-- React Native Gesture Handler - v1.10.3
-- React Native Paper - v4.9.2
-- React Native Vector Icons - v8.1.0
-- Redux - v4.1.1
-- React Redux - v7.2.4
-- Redux Thunk - v2.3.0
-- Firebase by Google - v8.2.3
-  - Firebase Analytics
-  - Firebase Auth
-  - Firestore Database
-  - Cloud Storage
-  - Cloud Functions
-- Node - v16.0.0
+- `React Native Expo - v42.0.1`
+- `Expo Camera - v11.2.2`
+- `Expo Image Picker - v10.2.2`
+- `React Navigation - v6.0.2`
+- `React Native Gesture Handler - v1.10.3`
+- `React Native Paper - v4.9.2`
+- `React Native Vector Icons - v8.1.0`
+- `Redux - v4.1.1`
+- `React Redux - v7.2.4`
+- `Redux Thunk - v2.3.0`
+- `Firebase by Google - v8.2.3`
+  - `Firebase Analytics`
+  - `Firebase Auth`
+  - `Firestore Database`
+  - `Cloud Storage`
+  - `Cloud Functions`
+- `Node - v16.0.0`
 
 <br />
 
@@ -32,6 +32,7 @@
 ## Immediate To - Dos :
 
 - [ ] [Fresh new UI](https://github.com/SubhamKarmakar24/snapshot/issues/12) #12
+- [ ] [Firebase App-Check module import giving 'no such module' error](https://github.com/SubhamKarmakar24/snapshot/issues/17) #17
 - [ ] [Image Compression required before upload](https://github.com/SubhamKarmakar24/snapshot/issues/6) #6
 - [ ] [Comments don't update when a comment is posted by user](https://github.com/SubhamKarmakar24/snapshot/issues/9) #9
 - [ ] [Size of image and aspect ratio in different devices](https://github.com/SubhamKarmakar24/snapshot/issues/13) #13
@@ -87,7 +88,39 @@ export const firebaseConfig =
 I have also created the **Firebase Cloud Functions** that is required for updating the **Likes count** in the app. The code is present in the `backend` folder, which can be run using `npm install` followed by `firebase deploy` in the terminal opened in the `backend` directory. But for the functions to deploy, you need a **Blaze plan** of Firebase. Although it won't charge you unless you exceed the quota, it still needs a billing account to provide you the Cloud services for free.
 
 <br />
-<br />
+
 ##
 
 A huge thanks to **Simcoder's** Youtube channel which helped me in building the bare bones of this app, upon which the future versions and extra features would be implemented, and hopefully be released to the public if the app meets the necessary performance and features that users may actually like.
+
+<br />
+<br />
+<br />
+
+**Read the CONTRIBUTING.md and CODE_OF_CONDUCT.md before contributing to this project.**
+
+<br />
+
+## License
+
+**MIT License**
+
+***Copyright (c) 2021 Subham Karmakar***
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+**THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.**
